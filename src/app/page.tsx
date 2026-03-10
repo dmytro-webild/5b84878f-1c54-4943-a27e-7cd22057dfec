@@ -125,27 +125,27 @@ export default function LandingPage() {
           features={[
             {
               id: "1",              title: "Breakfast Served All Day",              tags: ["Popular", "Always Available"],
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-pancakes-plate-breakfast-with-jam-spoon_23-2148417354.jpg",              imageAlt: "Golden pancakes with butter and syrup"
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-pancakes-plate-breakfast-with-jam-spoon_23-2148417354.jpg?_wi=1",              imageAlt: "Golden pancakes with butter and syrup"
             },
             {
               id: "2",              title: "Huge Menu Selection",              tags: ["Diverse", "Something for Everyone"],
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg",              imageAlt: "Delicious American cheeseburger"
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg?_wi=1",              imageAlt: "Delicious American cheeseburger"
             },
             {
               id: "3",              title: "Fast, Friendly Service",              tags: ["Quick", "Welcoming Staff"],
-              imageSrc: "http://img.b2bpic.net/free-photo/happy-friends-sitting-cafe_23-2148422400.jpg",              imageAlt: "Cozy diner interior with booth seating"
+              imageSrc: "http://img.b2bpic.net/free-photo/happy-friends-sitting-cafe_23-2148422400.jpg?_wi=1",              imageAlt: "Cozy diner interior with booth seating"
             },
             {
               id: "4",              title: "Home-Style Cooking",              tags: ["Fresh", "Authentic"],
-              imageSrc: "http://img.b2bpic.net/free-photo/barbecue-ribs_74190-5539.jpg",              imageAlt: "Tender BBQ ribs with coleslaw"
+              imageSrc: "http://img.b2bpic.net/free-photo/barbecue-ribs_74190-5539.jpg?_wi=1",              imageAlt: "Tender BBQ ribs with coleslaw"
             },
             {
               id: "5",              title: "Affordable Prices",              tags: ["Value", "Fair Pricing"],
-              imageSrc: "http://img.b2bpic.net/free-photo/vegetable-salad-bowl-table_23-2148080018.jpg",              imageAlt: "Fresh garden salad with vegetables"
+              imageSrc: "http://img.b2bpic.net/free-photo/vegetable-salad-bowl-table_23-2148080018.jpg?_wi=1",              imageAlt: "Fresh garden salad with vegetables"
             },
             {
               id: "6",              title: "Dine-In & Takeout",              tags: ["Flexible", "Convenient"],
-              imageSrc: "http://img.b2bpic.net/free-photo/top-view-cup-coffee-with-foam-red-cup-saucer_140725-14040.jpg",              imageAlt: "Fresh cup of hot coffee"
+              imageSrc: "http://img.b2bpic.net/free-photo/top-view-cup-coffee-with-foam-red-cup-saucer_140725-14040.jpg?_wi=1",              imageAlt: "Fresh cup of hot coffee"
             }
           ]}
           ariaLabel="Why customers love USA Restaurant"
@@ -163,22 +163,22 @@ export default function LandingPage() {
           gridVariant="three-columns-all-equal-width"
           products={[
             {
-              id: "breakfast-1",              name: "Pancakes & Waffles",              price: "Starting at $6.99",              variant: "Buttermilk, Blueberry, Chocolate Chip",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-pancakes-plate-breakfast-with-jam-spoon_23-2148417354.jpg",              imageAlt: "Fluffy pancakes with syrup and butter"
+              id: "breakfast-1",              name: "Pancakes & Waffles",              price: "Starting at $6.99",              variant: "Buttermilk, Blueberry, Chocolate Chip",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-pancakes-plate-breakfast-with-jam-spoon_23-2148417354.jpg?_wi=2",              imageAlt: "Fluffy pancakes with syrup and butter"
             },
             {
-              id: "breakfast-2",              name: "Egg Platters",              price: "Starting at $7.49",              variant: "With Bacon, Sausage, or Ham",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg",              imageAlt: "Classic eggs and bacon breakfast"
+              id: "breakfast-2",              name: "Egg Platters",              price: "Starting at $7.49",              variant: "With Bacon, Sausage, or Ham",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg?_wi=2",              imageAlt: "Classic eggs and bacon breakfast"
             },
             {
-              id: "lunch-1",              name: "American Burgers",              price: "Starting at $8.99",              variant: "Cheeseburger, Bacon Burger, Double Burger",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg",              imageAlt: "Gourmet American cheeseburger"
+              id: "lunch-1",              name: "American Burgers",              price: "Starting at $8.99",              variant: "Cheeseburger, Bacon Burger, Double Burger",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-burger-ingredients_23-2148235086.jpg?_wi=3",              imageAlt: "Gourmet American cheeseburger"
             },
             {
-              id: "lunch-2",              name: "BBQ Ribs",              price: "Starting at $14.99",              variant: "Half Rack, Full Rack with Sides",              imageSrc: "http://img.b2bpic.net/free-photo/barbecue-ribs_74190-5539.jpg",              imageAlt: "Smoky BBQ ribs with coleslaw"
+              id: "lunch-2",              name: "BBQ Ribs",              price: "Starting at $14.99",              variant: "Half Rack, Full Rack with Sides",              imageSrc: "http://img.b2bpic.net/free-photo/barbecue-ribs_74190-5539.jpg?_wi=2",              imageAlt: "Smoky BBQ ribs with coleslaw"
             },
             {
-              id: "lunch-3",              name: "Fresh Salads",              price: "Starting at $9.99",              variant: "Garden, Caesar, Greek, House Special",              imageSrc: "http://img.b2bpic.net/free-photo/vegetable-salad-bowl-table_23-2148080018.jpg",              imageAlt: "Crisp garden salad with fresh vegetables"
+              id: "lunch-3",              name: "Fresh Salads",              price: "Starting at $9.99",              variant: "Garden, Caesar, Greek, House Special",              imageSrc: "http://img.b2bpic.net/free-photo/vegetable-salad-bowl-table_23-2148080018.jpg?_wi=2",              imageAlt: "Crisp garden salad with fresh vegetables"
             },
             {
-              id: "lunch-4",              name: "Seafood Specials",              price: "Starting at $13.99",              variant: "Fish & Chips, Shrimp Plate, Combo Platter",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-cup-coffee-with-foam-red-cup-saucer_140725-14040.jpg",              imageAlt: "Gourmet seafood options"
+              id: "lunch-4",              name: "Seafood Specials",              price: "Starting at $13.99",              variant: "Fish & Chips, Shrimp Plate, Combo Platter",              imageSrc: "http://img.b2bpic.net/free-photo/top-view-cup-coffee-with-foam-red-cup-saucer_140725-14040.jpg?_wi=2",              imageAlt: "Gourmet seafood options"
             }
           ]}
           ariaLabel="Menu preview section"
@@ -190,7 +190,7 @@ export default function LandingPage() {
           title="Ready to Visit Us?"
           description="Call us today to reserve a table, ask about our daily specials, or place a takeout order. We're open 6 AM – 9 PM every day."
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/happy-friends-sitting-cafe_23-2148422400.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/happy-friends-sitting-cafe_23-2148422400.jpg?_wi=2"
           imageAlt="Welcoming interior of USA Restaurant"
           mediaAnimation="slide-up"
           mediaPosition="right"
